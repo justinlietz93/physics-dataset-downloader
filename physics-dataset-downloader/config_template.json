@@ -1,0 +1,44 @@
+{
+  "output_dir": "./datasets",
+  "google_drive_folder_id": null,
+  "max_workers": 4,
+  "chunk_size": 8192,
+  "verify_checksums": true,
+  "resume_downloads": true,
+  
+  "api_keys": {
+    "materials_project": null,
+    "kaggle_username": null,
+    "kaggle_key": null
+  },
+  
+  "aws_config": {
+    "region": "us-east-1",
+    "use_unsigned_requests": true
+  },
+  
+  "google_drive_config": {
+    "client_secrets_file": "client_secrets.json",
+    "credentials_file": "credentials.json"
+  },
+  
+  "globus_config": {
+    "client_id": null,
+    "endpoint_id": null
+  },
+  
+  "download_preferences": {
+    "preferred_formats": ["hdf5", "json", "csv"],
+    "max_file_size_gb": 100,
+    "skip_existing": true,
+    "create_manifest": true
+  },
+  
+  "logging": {
+    "level": "INFO",
+    "file": "dataset_downloader.log",
+    "max_size_mb": 100,
+    "backup_count": 5
+  }
+}
+
